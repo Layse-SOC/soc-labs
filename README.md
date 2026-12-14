@@ -7,4 +7,5 @@ Tecnóloga em ADS (UNINASSAU), pós-graduação em Cibersegurança em andamento 
 - Análise de phishing (labs)
 - Monitoramento de segurança Windows (labs)
 - Anotações de estudo: logs, redes, SIEM/EDR, MITRE ATT&CK (fundamentos)
+
 Todo o material é de estudo/laboratório, sem dados reais de empresas ou pessoas.
