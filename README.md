@@ -9,3 +9,11 @@ Tecnóloga em ADS (UNINASSAU), pós-graduação em Cibersegurança em andamento 
 - Anotações de estudo: logs, redes, SIEM/EDR, MITRE ATT&CK (fundamentos)
 
 Todo o material é de estudo/laboratório, sem dados reais de empresas ou pessoas.
+
+
+## Labs e relatórios
+
+| # | Lab | Sala TryHackMe | Status |
+|---|---|---|---|
+| 01 | [SOC L1 Alert Triage](relatorios/01-soc-l1-alert-triage.md) | SOC L1 Alert Triage | ✅ Concluído 15/12/2026 |
+| 02 | SOC L1 Alert Reporting | SOC L1 Alert Reporting | 🔜 Em breve |
