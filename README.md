@@ -16,4 +16,4 @@ Todo o material é de estudo/laboratório, sem dados reais de empresas ou pessoa
 | # | Lab | Sala TryHackMe | Status |
 |---|---|---|---|
 | 01 | [SOC L1 Alert Triage](relatorios/01-soc-l1-alert-triage.md) · [compacto PT](relatorios/01-soc-l1-alert-triage-compacto.md) · [compact EN](relatorios/01-soc-l1-alert-triage-compact-en.md) | SOC L1 Alert Triage | ✅ Concluído 15/12/2026 |
-| 02 | SOC L1 Alert Reporting | SOC L1 Alert Reporting | 🔜 Em breve |
+| 02 | [SOC L1 Alert Reporting](relatorios/02-soc-l1-alert-reporting.md) · [compacto PT](relatorios/02-soc-l1-alert-reporting-compacto.md) · [compact EN](relatorios/02-soc-l1-alert-reporting-compact-en.md) | SOC L1 Alert Reporting | ✅ Concluído 18/12/2026 |
