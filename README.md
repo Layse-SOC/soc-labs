@@ -19,7 +19,7 @@
 
 Este repositório reúne meus labs e relatórios de estudo em **SOC N1 / Blue Team**, feitos a partir da trilha **SOC Analyst Level 1** do TryHackMe. Aqui eu pratico e documento o básico bem feito: olhar um alerta no SIEM, buscar contexto, decidir se é verdadeiro ou falso positivo, registrar as evidências e escrever um reporte claro para o próximo nível.
 
-> **Transparência:** sou estudante em formação, **sem experiência profissional em SOC** e sem certificações concluídas até aqui. Tudo neste repositório é material de estudo — os cenários são de laboratório, e os relatórios mostram o meu raciocínio de triagem, não casos reais de uma empresa.
+> **Transparência:** sou estudante em formação, **sem experiência profissional em SOC** e certificada IBSEC — Analista SOC na Era da IA (Essencial, aprovada em dez/2026). Tudo neste repositório é material de estudo — os cenários são de laboratório, e os relatórios mostram o meu raciocínio de triagem, não casos reais de uma empresa.
 
 ## O que você encontra aqui
 
