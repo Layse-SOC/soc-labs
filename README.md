@@ -1,100 +1,77 @@
 <div align="center">
 
-# 🕹️ SOC LABS — SELECT YOUR MISSION
+# soc-labs
 
-### Fases práticas de SOC N1 · Layse Sampaio · Blue Team em formação
+### Labs e relatórios de estudo em SOC N1 · Layse Sampaio
 
-![TryHackMe](https://img.shields.io/badge/TryHackMe-SOC%20Analyst%20Level%201-red?style=for-the-badge)
+**Triagem de alertas, evidências e reporting — material de estudo, sem experiência profissional em SOC**
 
-![Blue Team](https://img.shields.io/badge/BLUE%20TEAM-triagem%20%2B%20reporte-00e5ff?style=for-the-badge)
+<img src="https://cdn.simpleicons.org/linux/ffffff" height="36" alt="Linux" />
+<img src="https://cdn.simpleicons.org/python/ffffff" height="36" alt="Python" />
+<img src="https://cdn.simpleicons.org/git/ffffff" height="36" alt="Git" />
+<img src="https://cdn.simpleicons.org/github/ffffff" height="36" alt="GitHub" />
 
-![Status](https://img.shields.io/badge/FASES%20CLEAR-2-39ff14?style=for-the-badge)
+</div>
 
-> 🐺 **Lobinho (companion):** *"Auuu! Cada fase aqui é um relatório de verdade: fila do SIEM, evidências, veredito e escalação. A player é a Layse — eu só uivo na torcida e ajudo a registrar."*
+---
+
+## Sobre
+
+Este repositório reúne meus labs e relatórios de estudo em **SOC N1 / Blue Team**, feitos a partir da trilha **SOC Analyst Level 1** do TryHackMe. Aqui eu pratico e documento o básico bem feito: olhar um alerta no SIEM, buscar contexto, decidir se é verdadeiro ou falso positivo, registrar as evidências e escrever um reporte claro para o próximo nível.
+
+> **Transparência:** sou estudante em formação, **sem experiência profissional em SOC** e sem certificações concluídas até aqui. Tudo neste repositório é material de estudo — os cenários são de laboratório, e os relatórios mostram o meu raciocínio de triagem, não casos reais de uma empresa.
+
+## O que você encontra aqui
+
+- **Lab 01 — Alert Triage:** 3 alertas analisados, 1 verdadeiro positivo escalado e 2 falsos positivos fechados · [relatório](relatorios/01-soc-alert-triage.md)
+- **Lab 02 — SOC Analyst Intro:** introdução ao papel do analista SOC e ao fluxo de trabalho · [relatório](relatorios/02-soc-analyst-intro.md)
+- **Análise de phishing:** em breve, seguindo a mesma estrutura dos labs anteriores
+- **Templates e evidências:** modelos de reporte e registros usados nos relatórios · [templates](templates/) · [evidências](relatorios/evidencias/)
+
+## Como eu trabalho um alerta
 
 ```text
-SIEM → contexto → veredito TP/FP
-→ MITRE → IOCs → 5 Ws → L2
+SIEM → contexto → veredito TP/FP → MITRE → IOCs → 5 Ws → L2
 ```
 
-</div>
+1. **Contexto primeiro:** quem, o quê, quando e onde o alerta aconteceu, antes de qualquer veredito.
+2. **Veredito com evidência:** verdadeiro positivo (TP) ou falso positivo (FP), sempre apontando o que sustenta a decisão.
+3. **MITRE ATT&CK e IOCs:** mapear a técnica quando ela aparece e listar os indicadores observados.
+4. **Reporte nos 5 Ws e escalação:** resumo claro do caso e, quando é TP, escalação para o L2 com o que já foi verificado.
 
----
+O **Lab 01 é o template de estrutura** dos relatórios deste repositório: os próximos labs seguem o mesmo formato de contexto, evidências, veredito, MITRE, IOCs, 5 Ws e escalação.
 
-## 🏆 PROVA PRIMEIRO
+## Labs e relatórios
 
-- 🧪 **Lab 01 — Alert Triage:** 3 alertas, 1 TP escalado / 2 FP fechados · [relatório](relatorios/01-soc-l1-alert-triage.md)
-- 📋 **Lab 02 — Alert Reporting:** 5 alertas com 5 Ws, 4 TP escalados / 1 FP justificado · [relatório](relatorios/02-soc-l1-alert-reporting.md)
-- 🏅 **Credencial IBM** *Cybersecurity Fundamentals* · [verificar na Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url)
+| Lab | Tema | O que foi feito | Status |
+|---|---|---|---|
+| [01 — Alert Triage](relatorios/01-soc-alert-triage.md) | Triagem de alertas no SIEM | 3 alertas: 1 TP escalado, 2 FP fechados | Concluído |
+| [02 — SOC Analyst Intro](relatorios/02-soc-analyst-intro.md) | Papel do analista SOC | Introdução ao fluxo de trabalho do SOC N1 | Concluído |
+| Análise de phishing | Phishing | — | Em breve |
 
----
+## Estrutura do repositório
 
-## 🗺️ MAPA DE FASES
+```text
+soc-labs/
+├── relatorios/          # relatórios dos labs, com evidências
+│   └── evidencias/
+└── templates/           # modelos de reporte reutilizáveis
+```
 
-| Fase | Status | Relatório |
-|---|---|---|
-| 🕹️ **01 · SOC L1 Alert Triage**<br>decidir o veredito | ✅ CLEAR<br>15/12/2026 | [Completo](relatorios/01-soc-l1-alert-triage.md)<br>[PT](relatorios/01-soc-l1-alert-triage-compacto.md) · [EN](relatorios/01-soc-l1-alert-triage-compact-en.md) |
-| 🕹️ **02 · SOC L1 Alert Reporting**<br>registrar e escalar | ✅ CLEAR<br>18/12/2026 | [Completo](relatorios/02-soc-l1-alert-reporting.md)<br>[PT](relatorios/02-soc-l1-alert-reporting-compacto.md) · [EN](relatorios/02-soc-l1-alert-reporting-compact-en.md) |
-| 🎣 **03 · Phishing**<br>SOC Simulator | 🔜 Em breve | — |
-| 🪟 **04 · Windows Monitoring**<br>eventos e logs | 🔜 Em breve | — |
+## Ferramentas e plataformas estudadas
 
----
+| Área | O que estou estudando |
+|---|---|
+| Plataforma | TryHackMe — trilha SOC Analyst Level 1 |
+| Triagem | Alertas de SIEM, veredito TP/FP e escalação para L2 |
+| Framework | MITRE ATT&CK (mapeamento de técnicas) |
+| Reporting | IOCs, 5 Ws e reporte de incidentes |
+| Base | Linux, redes e Python |
 
-## 🕹️ FASE 01 — SOC L1 Alert Triage ✅ `CLEAR!`
+## Contato
 
-**Objetivo da fase:** zerar a fila do SIEM decidindo, com evidência, o que é incidente real e o que é ruído.
+- GitHub: [@Layse-SOC](https://github.com/Layse-SOC)
+- LinkedIn: [Layse Sampaio](https://www.linkedin.com/in/layse-sampaio/)
+- TryHackMe: [layse.sampaio](https://tryhackme.com/p/layse.sampaio)
 
-- 🚨 3 alertas triados — **1 verdadeiro positivo, 2 falsos positivos**
-- 🎭 O alerta *Critical* (suposta exfiltração) era videoconferência legítima
-- 🦠 O alerta *High* era executável disfarçado de vídeo (`cats2025.mp4.exe`) — escalado ao L2 com hash e IOCs
-- 🧬 MITRE ATT&CK: T1204.002 · T1036.007
-
-> 🐺 **Lobinho:** *"Severidade indica potencial; contexto decide o veredito. Essa é a lição que fica da fase 1."*
-
-📄 [Relatório completo](relatorios/01-soc-l1-alert-triage.md) · [Versão compacta PT](relatorios/01-soc-l1-alert-triage-compacto.md) · [Compact EN](relatorios/01-soc-l1-alert-triage-compact-en.md)
-
----
-
-## 🕹️ FASE 02 — SOC L1 Alert Reporting ✅ `CLEAR!`
-
-**Objetivo da fase:** registrar cada caso com os **5 Ws** para outra pessoa agir sem refazer o trabalho.
-
-- 📋 5 alertas reportados — **4 verdadeiros positivos escalados, 1 falso positivo fechado**
-- 📤 Documento de RH compartilhado para fora após bloqueio de DLP
-- 🎣 Phishing entregue ao gerente de TI com SPF/DKIM falhando
-- 🐚 Shell reversa em servidor Exchange + varredura web de ~900 mil requisições
-- 🧬 MITRE ATT&CK: T1567 · T1566.001 · T1087 · T1190
-
-> 🐺 **Lobinho:** *"Escalação boa termina com a pergunta aberta que o L2 precisa responder. Auuu!"*
-
-📄 [Relatório completo](relatorios/02-soc-l1-alert-reporting.md) · [Versão compacta PT](relatorios/02-soc-l1-alert-reporting-compacto.md) · [Compact EN](relatorios/02-soc-l1-alert-reporting-compact-en.md)
-
----
-
-## 👾 PRÓXIMOS CHEFÕES
-
-- 🎣 **Phishing** — análise de e-mail, cabeçalhos, SPF/DKIM/DMARC e simulação no SOC Simulator
-- 🪟 **Windows Monitoring** — eventos, logs e detecção no endpoint
-- 🎯 **IBSEC Analista SOC Essencial** — certificação em preparação (fora do laboratório, na vida real)
-
----
-
-## ⚙️ REGRAS DO JOGO
-
-- 🧪 Ambiente **simulado** (TryHackMe): nenhum dado real de empresa ou pessoa
-- 🖼️ Prints recortados só no conteúdo do SIEM, sem distrações
-- ⚖️ Veredito sempre justificado com evidência — nunca por severidade isolada
-- 📄 Cada fase tem relatório completo + versões compactas PT/EN
-
-## 🎮 SOBRE A PLAYER
-
-**Layse Sampaio** — Tecnólogo em ADS (2023), pós-graduanda em Cibersegurança, TryHackMe SOC Level 1 em formação (19 salas a 100% em 18/12/2026), credencial IBM SkillsBuild *Cybersecurity Fundamentals* verificável na [Credly](https://www.credly.com/badges/8408ec17-2292-4f2d-9d30-c00e65abc4eb/public_url). Buscando a primeira oportunidade SOC N1 / suporte júnior em Fortaleza, Maracanaú ou remoto Brasil.
-
-- 💼 LinkedIn: [linkedin.com/in/layse-sampaio-soc](https://www.linkedin.com/in/layse-sampaio-soc)
-- 🕹️ Perfil arcade: [github.com/Layse-SOC](https://github.com/Layse-SOC)
-
-<div align="center">
-
-### `INSERT COIN` 🐺 próxima fase em breve — auuu!
-
-</div>
+<sub>🐺 Nas horas vagas, um joguinho original de navegador: [Lobinho SOC Arcade](https://github.com/Layse-SOC/lobinho-soc-arcade).</sub>
