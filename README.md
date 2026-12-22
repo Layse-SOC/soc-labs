@@ -23,10 +23,10 @@ Este repositório reúne meus labs e relatórios de estudo em **SOC N1 / Blue Te
 
 ## O que você encontra aqui
 
-- **Lab 01 — Alert Triage:** 3 alertas analisados, 1 verdadeiro positivo escalado e 2 falsos positivos fechados · [relatório](relatorios/01-soc-alert-triage.md)
-- **Lab 02 — SOC Analyst Intro:** introdução ao papel do analista SOC e ao fluxo de trabalho · [relatório](relatorios/02-soc-analyst-intro.md)
+- **Lab 01 — Alert Triage:** 3 alertas analisados, 1 verdadeiro positivo escalado e 2 falsos positivos fechados · [relatório](relatorios/01-soc-l1-alert-triage.md)
+- **Lab 02 — Alert Reporting:** 5 alertas analisados, 4 verdadeiros positivos e 1 falso positivo, com reporte estruturado · [relatório](relatorios/02-soc-l1-alert-reporting.md)
 - **Análise de phishing:** em breve, seguindo a mesma estrutura dos labs anteriores
-- **Templates e evidências:** modelos de reporte e registros usados nos relatórios · [templates](templates/) · [evidências](relatorios/evidencias/)
+- **Evidências:** registros usados nos relatórios · [pasta de evidências](relatorios/evidencias/)
 
 ## Como eu trabalho um alerta
 
@@ -45,17 +45,17 @@ O **Lab 01 é o template de estrutura** dos relatórios deste repositório: os p
 
 | Lab | Tema | O que foi feito | Status |
 |---|---|---|---|
-| [01 — Alert Triage](relatorios/01-soc-alert-triage.md) | Triagem de alertas no SIEM | 3 alertas: 1 TP escalado, 2 FP fechados | Concluído |
-| [02 — SOC Analyst Intro](relatorios/02-soc-analyst-intro.md) | Papel do analista SOC | Introdução ao fluxo de trabalho do SOC N1 | Concluído |
+| [01 — Alert Triage](relatorios/01-soc-l1-alert-triage.md) | Triagem de alertas no SIEM | 3 alertas: 1 TP escalado, 2 FP fechados | Concluído |
+| [02 — Alert Reporting](relatorios/02-soc-l1-alert-reporting.md) | Reporting de alertas | 5 alertas: 4 TP, 1 FP | Concluído |
 | Análise de phishing | Phishing | — | Em breve |
 
 ## Estrutura do repositório
 
 ```text
 soc-labs/
-├── relatorios/          # relatórios dos labs, com evidências
-│   └── evidencias/
-└── templates/           # modelos de reporte reutilizáveis
+├── relatorios/          # relatórios dos labs
+│   └── evidencias/      # evidências dos relatórios
+└── README.md
 ```
 
 ## Ferramentas e plataformas estudadas
